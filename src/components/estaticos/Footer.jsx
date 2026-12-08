@@ -77,7 +77,7 @@ const Footer = () => {
 
       {/* Copyright */}
       <div className="footer-bottom">
-        <p>&copy; {currentYear} Desarrollador Verdulería Online..|Roberto Gaona</p>
+        <p>&copy; {currentYear} Desarrollador Verdulería Online..</p>
       
       </div>
     </footer>
