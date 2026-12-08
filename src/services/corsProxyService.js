@@ -1,6 +1,6 @@
 // Servicio para manejo de productos con backend local y remoto
-const LOCAL_API_URL = "http://localhost:4001/api";
-const REMOTE_API_URL = "https://verduleria-backend-m19n.onrender.com/api";
+const REMOTE_API_URL = import.meta.env.VITE_API_URL || "https://verduleria-backend-m19n.onrender.com/api";
+const LOCAL_API_URL = import.meta.env.DEV ? "http://localhost:4001/api" : REMOTE_API_URL;
 const PROXY_URL = "https://api.allorigins.win/get?url=";
 
 // Sistema de persistencia local para datos mock
